@@ -8,12 +8,12 @@ const messagePaths = locales.flatMap(locale=>messages.map(msg=>
 
 const withNextIntl = createNextIntlPlugin({
   experimental: {
-    createMessagesDeclaration: messagePaths
-  }
+    createMessagesDeclaration: messagePaths,
+  },
 });
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  agentRules: false
 };
 
 export default withNextIntl(nextConfig);

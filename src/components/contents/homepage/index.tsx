@@ -11,7 +11,7 @@ export default function HomepageContent(){
      const t = useTranslations("index")
      return (
           <AppLayout>
-               <section className="space-y-4 text-center min-h-screen flex justify-center items-center flex-col">
+               <section className="space-y-4 text-center min-h-screen flex justify-center items-center flex-col" id="hero">
                     <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-semibold">{t("appName")}</h1>
                     <p className="text-sm md:text-base lg:text-lg xl:text-xl max-w-2xl">{t("appDescription")}</p>
                     <Button size="lg" asChild>

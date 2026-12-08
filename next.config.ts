@@ -26,7 +26,7 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: "/:asset(sounds|audio|backgrounds|icons)/:path*",
+        source: "/:asset(sounds|images/backgrounds)/:path*",
         headers: [
           {
             key: "Cache-Control",

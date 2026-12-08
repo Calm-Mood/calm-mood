@@ -32,7 +32,7 @@ export const absoluteLink = (locale: LangCodeType, path?: string) => {
   return absoluteURL(locale==="hy" ? redirectPath : `/${locale}${redirectPath}`)
 }
 
-export function getDailyBackground(): React.CSSProperties{
+export const getDailyBackground = (): React.CSSProperties => {
   const mod = Math.floor(Date.now() / (1000*60*60*24)) % 10;
   const jpg = `/images/backgrounds/bg-${mod+1}.jpg`;
   const webp = `/images/backgrounds/bg-${mod+1}.webp`
@@ -45,11 +45,12 @@ export function getDailyBackground(): React.CSSProperties{
   }
 }
 
-export function preloadAudio(...audioFiles: string[]) {
+export const preloadAudio = (...audioFiles: string[]) => {
   const set = new Set(audioFiles);
   const arr = audioFiles.filter(([key])=>set.has(key)).map((entries)=>entries[1]);
   arr.forEach(src => {
     const audio = new Audio(src);
+    audio.preload = "none"
     audio.load();
   });
 }

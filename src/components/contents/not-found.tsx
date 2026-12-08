@@ -10,7 +10,7 @@ export default function NotFoundContent(){
                <p className="font-heading text-3xl md:text-4xl lg:text-[42px] tracking-tight font-bold text-center">{t("title")}</p>
                <p className="text-base md:text-lg font-light text-center">{t("description")}</p>
                <Button asChild>
-                    <Link href="/">{t("backButton")}</Link>
+                    <Link href="/" prefetch={false}>{t("backButton")}</Link>
                </Button>
           </div>
      )

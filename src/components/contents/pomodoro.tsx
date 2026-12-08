@@ -81,6 +81,7 @@ export default function PomodoroContent(){
      useEffect(()=>{
           if(!pomodoroState.isStarted) return;
           audioRef.current = new Audio()
+          audioRef.current.preload = "none"
      },[pomodoroState.isStarted])
      useEffect(()=>{
           if (!runtime || !audioRef.current) return;

@@ -15,7 +15,7 @@ export default function HomepageContent(){
                     <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-semibold">{t("appName")}</h1>
                     <p className="text-sm md:text-base lg:text-lg xl:text-xl max-w-2xl">{t("appDescription")}</p>
                     <Button size="lg" asChild>
-                         <Link href="#about">{t("learnMore")}</Link>
+                         <Link href="#about" prefetch={false}>{t("learnMore")}</Link>
                     </Button>
                </section>
                <AboutSection/>

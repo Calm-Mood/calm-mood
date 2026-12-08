@@ -13,7 +13,29 @@ const withNextIntl = createNextIntlPlugin({
 });
 
 const nextConfig: NextConfig = {
-  agentRules: false
+  agentRules: false,
+  async headers() {
+    return [
+      {
+        source: "/:locale/:feature(sounds|breathing-exercise|pomodoro)/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=3600, must-revalidate",
+          },
+        ],
+      },
+      {
+        source: "/:asset(sounds|audio|backgrounds|icons)/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=604800",
+          },
+        ],
+      },
+    ];
+  },
 };
 
 export default withNextIntl(nextConfig);

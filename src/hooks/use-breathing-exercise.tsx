@@ -34,7 +34,7 @@ export default function useExercise(state: BreathingExerciseState){
                "/sounds/breathe-out-long.mp3"
           )
           audioRef.current = new Audio();
-          audioRef.current.preload = "auto";
+          audioRef.current.preload = "none"
      }, []);
 
      useEffect(() => {

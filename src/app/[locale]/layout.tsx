@@ -10,7 +10,6 @@ import { Raleway } from "next/font/google";
 import localFont from 'next/font/local'
 import { absoluteLink, absoluteURL, createMetaAlternates, KEYWORDS } from "@/lib/utils";
 import { WebSite, WithContext } from 'schema-dts'
-import GoogleAds from "@/components/google-ads";
 
 const arArchy = localFont({
   src: [
@@ -199,7 +198,6 @@ export default async function RootLayout({
             <Toaster />
           </NextIntlClientProvider>
         </ThemeProvider>
-        <GoogleAds/>
       </body>
     </html>
   );

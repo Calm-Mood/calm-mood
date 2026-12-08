@@ -4,7 +4,7 @@ import { ThemeProvider } from "@/components/theme-changer/theme-provider";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { routing } from "@/i18n/routing";
 import { notFound } from "next/navigation";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Toaster } from "sonner";
 import { Raleway } from "next/font/google";
 import localFont from 'next/font/local'
@@ -55,10 +55,17 @@ export interface RootLayoutProps{
   params: Promise<{locale: string}>
 }
 
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
 export async function generateMetadata({params}: RootLayoutProps): Promise<Metadata> {
   const {locale} = await params;
   if (!hasLocale(routing.locales, locale)) return notFound()
-  const t = await getTranslations("index");
+  const t = await getTranslations({
+    locale,
+    namespace: "index"
+  });
   return {
     metadataBase: new URL(absoluteURL()),
     title: {
@@ -160,6 +167,7 @@ export default async function RootLayout({
   if (!hasLocale(routing.locales, locale)) {
     notFound();
   }
+  setRequestLocale(locale)
   const t = await getTranslations("index");
   const jsonLd: WithContext<WebSite> = {
     '@context': 'https://schema.org',

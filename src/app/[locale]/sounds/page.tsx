@@ -4,14 +4,17 @@ import { getSounds } from "@/lib/sounds";
 import { absoluteLink, absoluteURL, createMetaAlternates, KEYWORDS } from "@/lib/utils";
 import { Metadata } from "next";
 import { hasLocale } from "next-intl";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 
 export async function generateMetadata({params}: {params: Promise<{locale: string}>}): Promise<Metadata> {
      const {locale} = await params;
      if (!hasLocale(routing.locales, locale)) return notFound();
      const sounds = await getSounds()
-     const t = await getTranslations("allSounds.page");
+     const t = await getTranslations({
+          locale,
+          namespace: "allSounds.page"
+     });
      const appTxt = await getTranslations("index")
      return {
           title: t("title"),
@@ -44,7 +47,10 @@ export async function generateMetadata({params}: {params: Promise<{locale: strin
      }
 }
 
-export default async function SoundsPage() {
+export default async function SoundsPage({params}: {params: Promise<{locale: string}>}) {
+     const {locale} = await params;
+     if (!hasLocale(routing.locales, locale)) return notFound()
+     setRequestLocale(locale)
      const sounds = await getSounds()
      return (
           <SoundsContent sounds={sounds}/>

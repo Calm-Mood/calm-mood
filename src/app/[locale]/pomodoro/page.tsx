@@ -3,13 +3,16 @@ import { routing } from "@/i18n/routing";
 import { absoluteLink, absoluteURL, createMetaAlternates, KEYWORDS } from "@/lib/utils";
 import { Metadata } from "next";
 import { hasLocale } from "next-intl";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 
 export async function generateMetadata({params}: {params: Promise<{locale: string}>}): Promise<Metadata> {
      const {locale} = await params;
      if (!hasLocale(routing.locales, locale)) return notFound()
-     const t = await getTranslations("pomodoro");
+     const t = await getTranslations({
+          locale,
+          namespace: "pomodoro"
+     });
      const appTxt = await getTranslations("index")
      return {
           title: t("title"),
@@ -42,7 +45,10 @@ export async function generateMetadata({params}: {params: Promise<{locale: strin
      }
 }
 
-export default function PomodoroPage(){
+export default async function PomodoroPage({params}: {params: Promise<{locale: string}>}){
+     const {locale} = await params;
+     if (!hasLocale(routing.locales, locale)) return notFound()
+     setRequestLocale(locale)
      return (
           <PomodoroContent/>
      )

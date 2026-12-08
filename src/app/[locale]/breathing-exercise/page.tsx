@@ -3,13 +3,16 @@ import { routing } from "@/i18n/routing";
 import { absoluteLink, absoluteURL, createMetaAlternates } from "@/lib/utils";
 import { Metadata } from "next";
 import { hasLocale } from "next-intl";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 
 export async function generateMetadata({params}: {params: Promise<{locale: string}>}): Promise<Metadata> {
      const {locale} = await params;
      if (!hasLocale(routing.locales, locale)) return notFound()
-     const t = await getTranslations("breathingExercise");
+     const t = await getTranslations({
+          locale,
+          namespace: "breathingExercise"
+     });
      const appTxt = await getTranslations("index")
      return {
           title: t("title"),
@@ -41,7 +44,10 @@ export async function generateMetadata({params}: {params: Promise<{locale: strin
      }
 }
 
-export default function BreathingExercisePage() {
+export default async function BreathingExercisePage({params}: {params: Promise<{locale: string}>}) {
+     const {locale} = await params;
+     if (!hasLocale(routing.locales, locale)) return notFound()
+     setRequestLocale(locale)
      return (
           <ExerciseContent/>
      );

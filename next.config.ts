@@ -26,7 +26,16 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: "/:asset(sounds|images/backgrounds)/:path*",
+        source: "/sounds/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=604800",
+          },
+        ],
+      },
+      {
+        source: "/images/backgrounds/:path*",
         headers: [
           {
             key: "Cache-Control",

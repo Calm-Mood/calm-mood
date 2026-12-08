@@ -96,7 +96,7 @@ Contributions are Always Welcome! Please read both [Code of Conduct][code-of-con
 ## License
 Distributed under the MIT License. See [LICENSE.md][license-url] for more information.
 
-> GitHub [@ArsenGabrielyan][github-url] &nbsp;&middot;&nbsp;
+> GitHub [@Arsen-2005][github-url] &nbsp;&middot;&nbsp;
 > [Arsen's Website][personal-site-url]
 
 <!-- Markdown stats links -->
@@ -141,5 +141,5 @@ Distributed under the MIT License. See [LICENSE.md][license-url] for more inform
 [sounds-screenshot]: ./.github/demo-sounds.png
 
 <!-- External Links -->
-[github-url]: https://github.com/ArsenGabrielyan
+[github-url]: https://github.com/Arsen-2005
 [personal-site-url]: https://arsen-2005.vercel.app

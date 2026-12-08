@@ -121,5 +121,5 @@ Take a deep breath, enjoy the process, and let’s make something beautiful toge
 [new-feature-request-url]: https://github.com/Calm-Mood/calm-mood/issues/new?assignees=&labels=&template=feature_request.md&title=
 [code-of-conduct-url]: https://github.com/Calm-Mood/calm-mood/blob/main/CODE_OF_CONDUCT.md
 
-> GitHub [@ArsenGabrielyan](https://github.com/ArsenGabrielyan) &nbsp;&middot;&nbsp;
+> GitHub [@Arsen-2005](https://github.com/Arsen-2005) &nbsp;&middot;&nbsp;
 > [Arsen's Website](https://arsen-2005.vercel.app)

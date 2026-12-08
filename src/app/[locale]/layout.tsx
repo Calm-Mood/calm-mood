@@ -75,7 +75,7 @@ export async function generateMetadata({params}: RootLayoutProps): Promise<Metad
     description: t("appDescription"),
     alternates: createMetaAlternates(locale),
     authors: {
-      url: "https://github.com/ArsenGabrielyan",
+      url: "https://github.com/Arsen-2005",
       name: t("author")
     },
     applicationName: t("appName"),

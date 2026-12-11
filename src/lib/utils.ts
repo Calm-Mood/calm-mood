@@ -1,5 +1,3 @@
-import { languages } from "@/i18n/config";
-import { LangCodeType } from "@/i18n/types";
 import { clsx, type ClassValue } from "clsx"
 import { Metadata } from "next";
 import { twMerge } from "tailwind-merge"
@@ -29,8 +27,8 @@ export const absoluteURL = (path?: string) => {
 
 export const getDailyBackground = (): React.CSSProperties => {
   const mod = Math.floor(Date.now() / (1000*60*60*24)) % 10;
-  const jpg = `/images/backgrounds/bg-${mod+1}.jpg`;
-  const webp = `/images/backgrounds/bg-${mod+1}.webp`
+  const jpg = `https://calm-mood.github.io/cdn/backgrounds/bg-${mod+1}.jpg`;
+  const webp = `https://calm-mood.github.io/cdn/backgrounds/bg-${mod+1}.webp`
   return {
     background: `url(${webp}), url(${jpg})`,
     backgroundRepeat: "no-repeat",

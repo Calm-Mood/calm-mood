@@ -1,7 +1,7 @@
 "use client"
 import AppLayout from "@/components/layout";
 import { cn } from "@/lib/utils";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "react-i18next";
 import { useState, useEffect } from "react";
 import PopupComponent from "../popup";
 import { Button } from "../ui/button";
@@ -14,8 +14,12 @@ import useExercise from "@/hooks/use-breathing-exercise";
 import { EXERCISE_INTERVAL_TIME } from "@/lib/constants";
 
 export default function ExerciseContent(){
-     const t = useTranslations("breathingExercise");
-     const settingsText = useTranslations("settings")
+     const {t} = useTranslation("pages",{
+          keyPrefix: "breathingExercise"
+     });
+     const {t: settingsText} = useTranslation(undefined,{
+          keyPrefix: "settings"
+     })
      const [exerciseState, setExerciseState] = useState<BreathingExerciseState>({
           text: t("breatheIn"),
           circleType: "growing",

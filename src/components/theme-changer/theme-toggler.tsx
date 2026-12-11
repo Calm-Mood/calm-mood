@@ -11,11 +11,13 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
-import { useTranslations } from "next-intl"
+import { useTranslation } from "react-i18next"
 
 export function ThemeToggler() {
   const { setTheme } = useTheme()
-  const t = useTranslations("theme")
+  const {t} = useTranslation(undefined,{
+      keyPrefix: "theme"
+  })
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>

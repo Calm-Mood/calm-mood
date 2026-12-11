@@ -1,13 +1,15 @@
 "use client"
 import { Button } from "@/components/ui/button";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "react-i18next";
 import Image from "next/image";
-import { Link } from "@/i18n/navigation";
+import Link from "next/link";
 import { useCurrentTheme } from "@/hooks/use-curr-theme";
 import { useEffect, useState } from "react";
 
 export default function AboutSection(){
-     const t = useTranslations("about")
+     const {t} = useTranslation("website",{
+          keyPrefix: "about"
+     })
      const currentTheme = useCurrentTheme()
      const [logo, setLogo] = useState("");
      useEffect(()=>{

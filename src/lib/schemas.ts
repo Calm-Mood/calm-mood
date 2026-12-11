@@ -1,7 +1,7 @@
-import { TFunction } from "@/i18n/types";
+import { TFunction } from "i18next";
 import * as z from "zod"
 
-export const getBreathingExerciseSchema = (t: TFunction<"settings.validations">) => z.object({
+export const getBreathingExerciseSchema = (t: TFunction<"common","settings.validations">) => z.object({
      exerciseTime: z.string().trim().refine(v => {
           const n = Number(v);
           return n >= 12 && n <= 300;
@@ -14,7 +14,7 @@ export const getBreathingExerciseSchema = (t: TFunction<"settings.validations">)
      ],t("exercise-type")),
 })
 
-export const getPomodoroSchema =  (t: TFunction<"pomodoro.validation">) => z.object({
+export const getPomodoroSchema =  (t: TFunction<"pages","pomodoro.validation">) => z.object({
      focus: z.string().trim().refine(v => {
           const n = Number(v);
           return n >= 25 && n <= 60;

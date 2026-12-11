@@ -1,19 +1,11 @@
 import PomodoroContent from "@/components/contents/pomodoro";
-import { routing } from "@/i18n/routing";
-import { absoluteLink, absoluteURL, createMetaAlternates, KEYWORDS } from "@/lib/utils";
+import { getServerTranslation } from "@/i18n/server";
+import { absoluteURL, createMetaAlternates, KEYWORDS } from "@/lib/utils";
 import { Metadata } from "next";
-import { hasLocale } from "next-intl";
-import { getTranslations, setRequestLocale } from "next-intl/server";
-import { notFound } from "next/navigation";
 
-export async function generateMetadata({params}: {params: Promise<{locale: string}>}): Promise<Metadata> {
-     const {locale} = await params;
-     if (!hasLocale(routing.locales, locale)) return notFound()
-     const t = await getTranslations({
-          locale,
-          namespace: "pomodoro"
-     });
-     const appTxt = await getTranslations("index")
+export async function generateMetadata(): Promise<Metadata> {
+     const {t} = await getServerTranslation("pages","pomodoro");
+     const {t: appTxt} = await getServerTranslation()
      return {
           title: t("title"),
           description: t("description"),
@@ -21,8 +13,7 @@ export async function generateMetadata({params}: {params: Promise<{locale: strin
           openGraph: {
                title: t("title"),
                description: t("description"),
-               url: absoluteLink(locale,"/pomodoro"),
-               locale,
+               url: absoluteURL("/pomodoro"),
                siteName: appTxt("appName"),
                type: "website",
                images: {
@@ -41,14 +32,11 @@ export async function generateMetadata({params}: {params: Promise<{locale: strin
                title: t("title"),
                description: t("description"),
           },
-          alternates: createMetaAlternates(locale,"/pomodoro"),
+          alternates: createMetaAlternates("/pomodoro"),
      }
 }
 
-export default async function PomodoroPage({params}: {params: Promise<{locale: string}>}){
-     const {locale} = await params;
-     if (!hasLocale(routing.locales, locale)) return notFound()
-     setRequestLocale(locale)
+export default async function PomodoroPage(){
      return (
           <PomodoroContent/>
      )

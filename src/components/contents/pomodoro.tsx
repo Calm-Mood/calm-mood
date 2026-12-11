@@ -9,10 +9,12 @@ import { PomodoroRuntime, PomodoroState, PomodoroType } from "@/lib/types/pomodo
 import PopupComponent from "../popup";
 import { INITIAL_POMODORO_STATE } from "@/lib/constants";
 import { ButtonGroup } from "../ui/button-group";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "react-i18next";
 
 export default function PomodoroContent(){
-     const t = useTranslations("pomodoro")
+     const {t} = useTranslation("pages",{
+          keyPrefix: "pomodoro"
+     })
      const [pomodoroState, setPomodoroState] = useState<PomodoroState>(INITIAL_POMODORO_STATE);
      const [runtime, setRuntime] = useState<PomodoroRuntime | null>(null);
      const prevPhase = useRef<PomodoroRuntime["phase"]>(null)

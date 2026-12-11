@@ -1,11 +1,13 @@
 "use client"
 import { Button } from "@/components/ui/button";
-import { Link } from "@/i18n/navigation";
+import Link from "next/link";
 import { Download } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "react-i18next";
 
 export default function DownloadSection(){
-     const t = useTranslations("download")
+     const {t} = useTranslation("website",{
+          keyPrefix: "download"
+     })
      return (
           <section className="bg-background text-foreground p-8 min-h-[40vh] flex justify-center scroll-m-20" id="downloads">
                <div className="flex flex-col items-center justify-center w-full gap-8 max-w-7xl">

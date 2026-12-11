@@ -1,8 +1,8 @@
 "use client"
 import Image from "next/image";
-import { Link } from "@/i18n/navigation";
+import Link from "next/link";
 import { Menu, X } from "lucide-react"
-import { useTranslations } from "next-intl";
+import { useTranslation } from "react-i18next";
 import { useIsMobile } from "@/hooks/use-mobile";
 import { Button } from "@/components/ui/button";
 import { useEffect, useMemo, useState } from "react";
@@ -19,7 +19,7 @@ const links = [
 ]
 
 export default function AppHeader(){
-     const t = useTranslations("index")
+     const {t} = useTranslation()
      const isMobile = useIsMobile()
      const [isOpen, setIsOpen] = useState(false);
      const [isSticky, setIsSticky] = useState(false);

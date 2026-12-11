@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
-import { locales } from "@/i18n/config";
-import { absoluteLink, absoluteURL } from "@/lib/utils";
+import { absoluteURL } from "@/lib/utils";
+
+export const dynamic = "force-static"
 
 export default function Sitemap(): MetadataRoute.Sitemap{
      const routes = [
@@ -15,15 +16,6 @@ export default function Sitemap(): MetadataRoute.Sitemap{
                lastModified: new Date(),
                changeFrequency: "weekly",
                priority,
-               alternates: {
-                    languages: {
-                         "x-default": absoluteURL(route),
-                         ...Object.fromEntries(locales.map((locale) => [
-                              locale,
-                              absoluteLink(locale,route)
-                         ])
-                   )}
-               }
           }
      })
 }

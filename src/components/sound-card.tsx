@@ -1,13 +1,13 @@
 "use client"
 import { ISounds, PlayBackType } from "@/lib/types"
 import { Slider } from "@/components/ui/slider"
-import { useLocale } from "next-intl";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Volume, Volume1, Volume2, VolumeOff } from "lucide-react";
 import { toast } from "sonner";
 import { cn } from "@/lib/utils";
 import { Spinner } from "./ui/spinner";
 import { SOUND_ICONS } from "@/lib/sounds";
+import { useLocale } from "@/i18n/locale";
 
 interface SoundCardProps{
      data: ISounds,
@@ -16,7 +16,7 @@ interface SoundCardProps{
 }
 export default function SoundCard({data, playback, errorMessage}: SoundCardProps){
      const {id,title,url} = data;
-     const locale = useLocale()
+     const {locale} = useLocale()
      const [volume, setVolume] = useState(0);
      const [loader, setLoader] = useState({ isLoading: false, isLoaded: false });
      const audioRef = useRef<HTMLAudioElement>(null);

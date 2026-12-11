@@ -1,14 +1,14 @@
 "use client"
 import AppLayout from "@/components/layout";
 import { Button } from "@/components/ui/button";
-import { useTranslations } from "next-intl";
-import { Link } from "@/i18n/navigation";
+import { useTranslation } from "react-i18next";
+import Link from "next/link";
 import FeaturesSection from "./features-section";
 import AboutSection from "./about-section";
 import DownloadSection from "./download-section";
 
 export default function HomepageContent(){
-     const t = useTranslations("index")
+     const {t} = useTranslation()
      return (
           <AppLayout>
                <section className="space-y-4 text-center min-h-screen flex justify-center items-center flex-col" id="hero">

@@ -1,11 +1,11 @@
-import { Link } from "@/i18n/navigation";
-import { useTranslations } from "next-intl";
+import Link from "next/link";
+import { useTranslation } from "react-i18next";
 import { Button } from "../ui/button";
 import { SiGithub } from "react-icons/si"
 
 export default function AppFooter(){
      const year = new Date().getFullYear();
-     const t = useTranslations("index");
+     const {t} = useTranslation();
      return (
           <footer className="bg-[#466934] text-white py-3 px-5 flex justify-between items-center gap-2 flex-col md:flex-row">
                <p className="font-heading text-center md:text-left text-lg md:text-base">&copy; {year} <Link href="https://github.com/Arsen-2005" className="text-white underline hover:text-[#d0e9bf]" prefetch={false}>{t("author")}</Link> | {t("allRightsReserved")}</p>

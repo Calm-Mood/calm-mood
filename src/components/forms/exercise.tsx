@@ -9,7 +9,7 @@ import { useMemo } from "react"
 import { BREATHING_PATTERNS } from "@/lib/constants/maps";
 import { RadioGroup, RadioGroupItem } from "../ui/radio-group";
 import { PRESETS } from "@/lib/constants";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "react-i18next";
 
 interface Props{
      onSubmit: (values: BreathingExerciseType) => void,
@@ -21,7 +21,9 @@ interface Props{
 }
 
 export default function ExerciseSettings({onSubmit, setOpen, defaultValue}: Props){
-     const validationText = useTranslations("settings.validations")
+     const {t: validationText} = useTranslation(undefined,{
+          keyPrefix: "settings.validations"
+     })
      const form = useForm<BreathingExerciseType>({
           resolver: zodResolver(getBreathingExerciseSchema(validationText)),
           defaultValues: {
@@ -32,8 +34,12 @@ export default function ExerciseSettings({onSubmit, setOpen, defaultValue}: Prop
      const cycleMs = Number(form.watch("exerciseTime")) * 1000;
      const holdTime = useMemo(()=>cycleMs/5, [cycleMs]);
      const growTime = holdTime * 2;
-     const t = useTranslations("settings");
-     const patternTxt = useTranslations("breathingExercise.patterns")
+     const {t} = useTranslation(undefined,{
+          keyPrefix: "settings"
+     });
+     const {t: patternTxt} = useTranslation("pages",{
+          keyPrefix: "breathingExercise.patterns"
+     })
      return (
           <form onSubmit={form.handleSubmit(onSubmit)}>
                <FieldSet>

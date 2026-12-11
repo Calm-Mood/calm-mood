@@ -1,25 +1,23 @@
 {
-  "index": {
-    "appName": "Հանգիստ Տրամադրություն",
-    "appDescription": "Եթե դուք ունեք սթրես, լարվածություն կամ դեպրեսիա, դուք ճիշտ տեղ եք եկել: Լսե՛ք և վայելեք։",
-    "author": "Արսեն Գ.",
-    "langSwitcherLabel": "Փոխել լեզուն",
-    "logo": {
-      "original": "/images/logos/logo.webp",
-      "green": "/images/logos/logo-green.webp",
-      "lime": "/images/logos/logo-lime.webp"
-    },
-    "og-image": "/images/og-image/main.png",
-    "allRightsReserved": "Բոլոր իրավունքները պաշտպանված են",
-    "github-link": "Դիտել GitHub-ում",
-    "links": {
-      "sounds": "Բոլոր Ձայները",
-      "exercise": "Շնչառական վարժություն",
-      "pomodoro": "Պոմոդորո"
-    },
-    "backButton": "Վերադառնալ",
-    "learnMore": "Մանրամասն"
+  "appName": "Հանգիստ Տրամադրություն",
+  "appDescription": "Եթե դուք ունեք սթրես, լարվածություն կամ դեպրեսիա, դուք ճիշտ տեղ եք եկել: Լսե՛ք և վայելեք։",
+  "author": "Արսեն Գ.",
+  "langSwitcherLabel": "Փոխել լեզուն",
+  "logo": {
+    "original": "/images/logos/logo.webp",
+    "green": "/images/logos/logo-green.webp",
+    "lime": "/images/logos/logo-lime.webp"
   },
+  "og-image": "/images/og-image/main.png",
+  "allRightsReserved": "Բոլոր իրավունքները պաշտպանված են",
+  "github-link": "Դիտել GitHub-ում",
+  "links": {
+    "sounds": "Բոլոր Ձայները",
+    "exercise": "Շնչառական վարժություն",
+    "pomodoro": "Պոմոդորո"
+  },
+  "backButton": "Վերադառնալ",
+  "learnMore": "Մանրամասն",
   "notFound": {
     "title": "Այս էջը չի գտնվել",
     "description": "Այս էջը, որ դուք փնտրում եք, չի գտնվել: Հնարավոր է սխալ մուտքագրել հասցեն, էջը տեղափոխվել է կամ ընդհանրապես գոյություն չունի:",

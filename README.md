@@ -8,7 +8,7 @@
 <h1 align="center">Calm Mood</h1>
 <p align="center">A meditation app that helps you calm the human nervous system in case of stress, tension or depression.</p>
 <p align="center">
-     <a href="https://calm-mood.vercel.app/">View Demo</a>
+     <a href="https://calm-mood.github.io/">View Demo</a>
      &nbsp;&middot;&nbsp;
      <a href="https://github.com/Calm-Mood/calm-mood/issues/new?assignees=&labels=&template=bug_report.md&title=">Report bug</a>
      &nbsp;&middot;&nbsp;
@@ -118,7 +118,7 @@ Distributed under the MIT License. See [LICENSE.md][license-url] for more inform
 [code-of-conduct-url]: https://github.com/Calm-Mood/calm-mood/blob/main/CODE_OF_CONDUCT.md
 [contributing-url]: https://github.com/Calm-Mood/calm-mood/blob/main/CONTRIBUTING.md
 [changelog-url]: https://github.com/Calm-Mood/calm-mood/blob/main/CHANGELOG.md
-[website-url]: https://calm-mood.vercel.app/
+[website-url]: https://calm-mood.github.io/
 [version-shield]: https://img.shields.io/github/package-json/v/Calm-Mood/calm-mood?style=for-the-badge
 [vercel-stats-shield]: https://vercelbadge.vercel.app/api/Calm-Mood/calm-mood?style=for-the-badge
 
@@ -142,4 +142,4 @@ Distributed under the MIT License. See [LICENSE.md][license-url] for more inform
 
 <!-- External Links -->
 [github-url]: https://github.com/Arsen-2005
-[personal-site-url]: https://arsen-2005.vercel.app
+[personal-site-url]: https://arsen-2005.github.io

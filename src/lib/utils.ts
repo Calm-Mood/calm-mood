@@ -23,13 +23,8 @@ export const KEYWORDS = [
 ];
 
 export const absoluteURL = (path?: string) => {
-  const url = process.env.NODE_ENV==="production" ? "https://calm-mood.vercel.app" : "http://localhost:3000";
+  const url = process.env.NODE_ENV==="production" ? "https://calm-mood.github.io" : "http://localhost:3000";
   return !path ? url : `${url}${path}`
-}
-
-export const absoluteLink = (locale: LangCodeType, path?: string) => {
-  const redirectPath = !path ? "/" : path
-  return absoluteURL(locale==="hy" ? redirectPath : `/${locale}${redirectPath}`)
 }
 
 export const getDailyBackground = (): React.CSSProperties => {
@@ -55,9 +50,8 @@ export const preloadAudio = (...audioFiles: string[]) => {
   });
 }
 
-export function createMetaAlternates(locale: LangCodeType, url?: string): Metadata["alternates"] {
+export function createMetaAlternates(url?: string): Metadata["alternates"] {
   return {
-    languages: Object.fromEntries(languages.map(l => [l.code, `/${l.code}${url}`])),
-    canonical: absoluteLink(locale,url)
+    canonical: absoluteURL(url)
   }
 }

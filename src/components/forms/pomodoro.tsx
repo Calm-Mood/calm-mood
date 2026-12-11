@@ -7,14 +7,18 @@ import { Field, FieldError, FieldGroup, FieldLabel, FieldSet } from "../ui/field
 import { Button } from "../ui/button";
 import { Input } from "../ui/input";
 import { AlarmClock } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "react-i18next";
 
 interface PomodoroFormProps{
      onSubmit: (values: PomodoroType) => void
 }
 export default function PomodoroForm({onSubmit}: PomodoroFormProps){
-     const t = useTranslations("pomodoro.form");
-     const validationTxt = useTranslations("pomodoro.validation")
+     const {t} = useTranslation("pages",{
+          keyPrefix: "pomodoro.form"
+     });
+     const {t: validationTxt} = useTranslation("pages",{
+          keyPrefix: "pomodoro.validation"
+     });
      const form = useForm<PomodoroType>({
           resolver: zodResolver(getPomodoroSchema(validationTxt)),
           defaultValues: {

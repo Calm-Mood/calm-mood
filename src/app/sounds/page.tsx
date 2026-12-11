@@ -1,21 +1,13 @@
 import SoundsContent from "@/components/contents/sounds";
-import { routing } from "@/i18n/routing";
+import { getServerTranslation } from "@/i18n/server";
 import { getSounds } from "@/lib/sounds";
-import { absoluteLink, absoluteURL, createMetaAlternates, KEYWORDS } from "@/lib/utils";
+import { absoluteURL, createMetaAlternates, KEYWORDS } from "@/lib/utils";
 import { Metadata } from "next";
-import { hasLocale } from "next-intl";
-import { getTranslations, setRequestLocale } from "next-intl/server";
-import { notFound } from "next/navigation";
 
-export async function generateMetadata({params}: {params: Promise<{locale: string}>}): Promise<Metadata> {
-     const {locale} = await params;
-     if (!hasLocale(routing.locales, locale)) return notFound();
+export async function generateMetadata(): Promise<Metadata> {
      const sounds = await getSounds()
-     const t = await getTranslations({
-          locale,
-          namespace: "allSounds.page"
-     });
-     const appTxt = await getTranslations("index")
+     const {t} = await getServerTranslation("pages","allSounds.page")
+     const {t: appTxt} = await getServerTranslation()
      return {
           title: t("title"),
           description: t("description"),
@@ -23,8 +15,7 @@ export async function generateMetadata({params}: {params: Promise<{locale: strin
           openGraph: {
                title: t("title"),
                description: t("description"),
-               url: absoluteLink(locale,"/sounds"),
-               locale,
+               url: absoluteURL("/sounds"),
                siteName: appTxt("appName"),
                type: "website",
                images: {
@@ -43,14 +34,11 @@ export async function generateMetadata({params}: {params: Promise<{locale: strin
                title: t("title"),
                description: t("description"),
           },
-          alternates: createMetaAlternates(locale,"/sounds"),
+          alternates: createMetaAlternates("/sounds"),
      }
 }
 
-export default async function SoundsPage({params}: {params: Promise<{locale: string}>}) {
-     const {locale} = await params;
-     if (!hasLocale(routing.locales, locale)) return notFound()
-     setRequestLocale(locale)
+export default async function SoundsPage() {
      const sounds = await getSounds()
      return (
           <SoundsContent sounds={sounds}/>

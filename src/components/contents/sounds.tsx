@@ -1,6 +1,6 @@
 "use client"
 import AppLayout from "@/components/layout";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "react-i18next";
 import { Button } from "../ui/button";
 import { Pause, Play, Square } from "lucide-react";
 import SoundCard from "../sound-card";
@@ -11,7 +11,9 @@ interface SoundsContentProps{
      sounds: ISounds[]
 }
 export default function SoundsContent({sounds}: SoundsContentProps){
-     const t = useTranslations("allSounds.page")
+     const {t} = useTranslation("pages",{
+          keyPrefix: "allSounds.page"
+     })
      const [playback, setPlayback] = useState<PlayBackType>("idle")
      const handlePlayPause = () => {
           setPlayback(pb=>pb==="playing" ? "paused" : "playing")

@@ -11,7 +11,7 @@ export default function AppFooter(){
                <p className="font-heading text-center md:text-left text-lg md:text-base">&copy; {year} <Link href="https://github.com/Arsen-2005" className="text-white underline hover:text-[#d0e9bf]" prefetch={false}>{t("author")}</Link> | {t("allRightsReserved")}</p>
                <div className="flex items-center gap-2">
                     <Button variant="ghost" asChild>
-                         <Link href="https://github.com/Calm-Mood/calm-mood" prefetch={false}><SiGithub className="size-6"/> {t("github-link")}</Link>
+                         <Link href="https://github.com/Calm-Mood" prefetch={false}><SiGithub className="size-6"/> {t("github-link")}</Link>
                     </Button>
                </div>
           </footer>

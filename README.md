@@ -10,9 +10,9 @@
 <p align="center">
      <a href="https://calm-mood.github.io/">View Demo</a>
      &nbsp;&middot;&nbsp;
-     <a href="https://github.com/Calm-Mood/calm-mood/issues/new?assignees=&labels=&template=bug_report.md&title=">Report bug</a>
+     <a href="https://github.com/Calm-Mood/calm-mood.github.io/issues/new?assignees=&labels=&template=bug_report.md&title=">Report bug</a>
      &nbsp;&middot;&nbsp;
-     <a href="https://github.com/Calm-Mood/calm-mood/issues/new?assignees=&labels=&template=feature_request.md&title=">Request Feature</a>
+     <a href="https://github.com/Calm-Mood/calm-mood.github.io/issues/new?assignees=&labels=&template=feature_request.md&title=">Request Feature</a>
 </p>
 
 ![Version][version-shield]
@@ -100,27 +100,27 @@ Distributed under the MIT License. See [LICENSE.md][license-url] for more inform
 > [Arsen's Website][personal-site-url]
 
 <!-- Markdown stats links -->
-[star-history-chart]: https://api.star-history.com/svg?repos=Calm-Mood/calm-mood&type=Date
-[star-history-url]: https://api.star-history.com/svg?repos=Calm-Mood/calm-mood&type=Date
-[contributors-shield]: https://img.shields.io/github/contributors/Calm-Mood/calm-mood.svg?style=for-the-badge
-[contributors-url]: https://github.com/Calm-Mood/calm-mood/graphs/contributors
-[top-contributors]: https://contrib.rocks/image?repo=Calm-Mood/calm-mood
-[forks-shield]: https://img.shields.io/github/forks/Calm-Mood/calm-mood.svg?style=for-the-badge
-[forks-url]: https://github.com/Calm-Mood/calm-mood/network/members
-[stars-shield]: https://img.shields.io/github/stars/Calm-Mood/calm-mood.svg?style=for-the-badge
-[stars-url]: https://github.com/Calm-Mood/calm-mood/stargazers
-[issues-shield]: https://img.shields.io/github/issues/Calm-Mood/calm-mood.svg?style=for-the-badge
-[issues-url]: https://github.com/Calm-Mood/calm-mood/issues
-[license-shield]: https://img.shields.io/github/license/Calm-Mood/calm-mood?style=for-the-badge
-[license-url]: https://github.com/Calm-Mood/calm-mood/blob/main/LICENSE.md
-[created-at-shield]: https://img.shields.io/github/created-at/Calm-Mood/calm-mood?style=for-the-badge
-[repo-size-shield]: https://img.shields.io/github/repo-size/Calm-Mood/calm-mood?style=for-the-badge
-[code-of-conduct-url]: https://github.com/Calm-Mood/calm-mood/blob/main/CODE_OF_CONDUCT.md
-[contributing-url]: https://github.com/Calm-Mood/calm-mood/blob/main/CONTRIBUTING.md
-[changelog-url]: https://github.com/Calm-Mood/calm-mood/blob/main/CHANGELOG.md
+[star-history-chart]: https://api.star-history.com/svg?repos=Calm-Mood/calm-mood.github.io&type=Date
+[star-history-url]: https://api.star-history.com/svg?repos=Calm-Mood/calm-mood.github.io&type=Date
+[contributors-shield]: https://img.shields.io/github/contributors/Calm-Mood/calm-mood.github.io.svg?style=for-the-badge
+[contributors-url]: https://github.com/Calm-Mood/calm-mood.github.io/graphs/contributors
+[top-contributors]: https://contrib.rocks/image?repo=Calm-Mood/calm-mood.github.io
+[forks-shield]: https://img.shields.io/github/forks/Calm-Mood/calm-mood.github.io.svg?style=for-the-badge
+[forks-url]: https://github.com/Calm-Mood/calm-mood.github.io/network/members
+[stars-shield]: https://img.shields.io/github/stars/Calm-Mood/calm-mood.github.io.svg?style=for-the-badge
+[stars-url]: https://github.com/Calm-Mood/calm-mood.github.io/stargazers
+[issues-shield]: https://img.shields.io/github/issues/Calm-Mood/calm-mood.github.io.svg?style=for-the-badge
+[issues-url]: https://github.com/Calm-Mood/calm-mood.github.io/issues
+[license-shield]: https://img.shields.io/github/license/Calm-Mood/calm-mood.github.io?style=for-the-badge
+[license-url]: https://github.com/Calm-Mood/calm-mood.github.io/blob/main/LICENSE.md
+[created-at-shield]: https://img.shields.io/github/created-at/Calm-Mood/calm-mood.github.io?style=for-the-badge
+[repo-size-shield]: https://img.shields.io/github/repo-size/Calm-Mood/calm-mood.github.io?style=for-the-badge
+[code-of-conduct-url]: https://github.com/Calm-Mood/calm-mood.github.io/blob/main/CODE_OF_CONDUCT.md
+[contributing-url]: https://github.com/Calm-Mood/calm-mood.github.io/blob/main/CONTRIBUTING.md
+[changelog-url]: https://github.com/Calm-Mood/calm-mood.github.io/blob/main/CHANGELOG.md
 [website-url]: https://calm-mood.github.io/
-[version-shield]: https://img.shields.io/github/package-json/v/Calm-Mood/calm-mood?style=for-the-badge
-[vercel-stats-shield]: https://vercelbadge.vercel.app/api/Calm-Mood/calm-mood?style=for-the-badge
+[version-shield]: https://img.shields.io/github/package-json/v/Calm-Mood/calm-mood.github.io?style=for-the-badge
+[vercel-stats-shield]: https://vercelbadge.vercel.app/api/Calm-Mood/calm-mood.github.io?style=for-the-badge
 
 <!-- Languages -->
 [nextjs-shield]: https://img.shields.io/badge/next%20js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white
